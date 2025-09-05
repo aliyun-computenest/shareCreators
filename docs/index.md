@@ -1,57 +1,41 @@
-# Demo服务实例部署文档
+# ShareCreators服务实例部署文档
 
 ## 概述
 
-`(服务概述内容)`。
-
 ```
-eg：
-
-Demo服务是计算巢提供的示例。
-本文向您介绍如何开通计算巢上的`Demo`服务，以及部署流程和使用说明。
+ShareCreators是专业的数字资产管理工具（DAM），通过智能化的AI功能和创新的技术解决方案，帮助企业高效管理数字资产，并促进内外部团队的协同合作
 ```
 
 ## 计费说明
 
-`(计费说明内容)`
-
 ```
-eg:
 
-Demo在计算巢上的费用主要涉及：
+ShareCreators在计算巢上的费用主要涉及：
 
 - 所选vCPU与内存规格
 - 系统盘类型及容量
 - 公网带宽
+- 软件使用费用
 
 计费方式包括：
-
-- 按量付费（小时）
 - 包年包月
 
 目前提供如下实例：
 
-| 规格族 | vCPU与内存 | 系统盘 | 公网带宽 |
-| --- | --- | --- | --- |
-| ecs.r6.xlarge | 内存型r6，4vCPU 32GiB | ESSD云盘 200GiB PL0 | 固定带宽1Mbps |
-
 预估费用在创建实例时可实时看到。
-如需更多规格、其他服务（如集群高可用性要求、企业级支持服务等），请联系我们 [mailto:xx@xx.com](mailto:xx@xx.com)。
+如需更多规格、其他服务（如集群高可用性要求、企业级支持服务等），请联系我们 [mailto:hr@sharecreators.com](mailto:hr@sharecreators.com)。
 
 ```
 
 ## 部署架构
 
-`(部署概述内容)`
 
 ## RAM账号所需权限
-
-`(权限策略内容)`
 
 ```
 eg: 
 
-Demo服务需要对ECS、VPC等资源进行访问和创建操作，若您使用RAM用户创建服务实例，需要在创建服务实例前，对使用的RAM用户的账号添加相应资源的权限。添加RAM权限的详细操作，请参见[为RAM用户授权](https://help.aliyun.com/document_detail/121945.html)。所需权限如下表所示。
+ShareCreators服务需要对ECS、VPC等资源进行访问和创建操作，若您使用RAM用户创建服务实例，需要在创建服务实例前，对使用的RAM用户的账号添加相应资源的权限。添加RAM权限的详细操作，请参见[为RAM用户授权](https://help.aliyun.com/document_detail/121945.html)。所需权限如下表所示。
 
 
 | 权限策略名称 | 备注 |
@@ -64,68 +48,38 @@ Demo服务需要对ECS、VPC等资源进行访问和创建操作，若您使用R
 
 ### 部署步骤
 
-`(部署步骤内容)`
-
 ```
 eg:
 
 1. 单击部署链接，进入服务实例部署界面，根据界面提示，填写参数完成部署。
-2. 补充示意图。
+2. 部署完成后，拿到控制台的licenseID，选择运维管理-->系统激活，根据提示填写参数，激活系统
 ```
 ### 部署参数说明
 
-`(部署参数说明内容)`
 
-```
-eg:
-
-您在创建服务实例的过程中，需要配置服务实例信息。下文介绍云XR实时渲染平台服务实例输入参数的详细信息。
-
-| 参数组 | 参数项 | 示例 | 说明 |
-| --- | --- | --- | --- |
-| 服务实例名称 |  | test | 实例的名称 |
-| 地域 |  | 华北2（北京） | 选中服务实例的地域，建议就近选中，以获取更好的网络延时。 |
-```
 
 ### 验证结果
 
-`(验证结果内容)`
-
 ```
-eg:
-
-1. 查看服务实例。服务实例创建成功后，部署时间大约需要2分钟。部署完成后，页面上可以看到对应的服务实例。 
-2. 通过服务实例访问TuGraph。进入到对应的服务实例后，可以在页面上获取到web、rpc、ssh共3种使用方式。
+1. 查看服务实例。服务实例创建成功后，部署时间大约需要4分钟。部署完成后，页面上可以看到对应的服务实例。 
+2. 通过http://CentOS机器外网IP/ 访问 初始账号：admin@orange.com 初始密码：ShareCreators@888 请及时修改密码
 ```
 
-### 使用Demo
-
-`(服务使用说明内容)`
+### 使用ShareCreators
 
 ```
-eg:
-
-请访问Demo官网了解如何使用：[使用文档](https://www.aliyun.com)
+请访问ShareCreators官网了解如何使用：[使用文档](https://help.sharecreators.com/)
 ```
 
 ## 问题排查
 
-`(服务使用说明内容)`
-
 ```
-eg:
 
-请访问[Demo的问题排查链接](https://www.aliyun.com)获取帮助。
+请访问[ShareCreators的问题排查链接](https://help.sharecreators.com/)获取帮助。
 ```
 
 ## 联系我们
 
-欢迎访问Demo官网（[https://www.aliyun.com](https://www.aliyun.com)）了解更多信息。
+欢迎访问ShareCreators官网（[https://help.sharecreators.com/](https://help.sharecreators.com/)）了解更多信息。
 
 联系邮箱：[https://www.aliyun.com](mailto:https://www.aliyun.com)
-
-社区版开源地址：[https://github.com/](https://github.com/)
-
-扫码关注微信公众号，技术博客、活动通知不容错过：
-
-`(添加二维码图片)`
